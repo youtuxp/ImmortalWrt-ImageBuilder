@@ -491,7 +491,7 @@ on:
       custom_router_ip:
         description: "请设置路由器的管理地址 格式:192.168.x.1 或 10.x.x.1"
         required: true
-        default: "192.168.100.1"
+        default: "192.168.8.1"
       luci_theme:
         description: "选择刷机后默认显示的主题。Bootstrap 为系统内置保底(不额外装包)；其余三项会追加安装并设为默认"
         required: false
